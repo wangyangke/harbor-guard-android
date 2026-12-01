@@ -1,0 +1,30 @@
+# 构建产物（平台从源码构建）
+**/build/
+build/
+.gradle/
+**/intermediates/
+**/outputs/
+
+# 本地配置与本机路径
+local.properties
+.idea/
+*.iml
+.kotlin/
+.scratch/
+
+# IL2CPP 中间产物与调试符号（预编译 so 已在 jniLibs）
+Il2CppOutputProject/
+*_BurstDebugInformation_DoNotShip/
+symbols/
+
+# 打包产物（平台统一签名，APK/AAB 不入库）
+*.apk
+*.aab
+dist/
+releases/
+
+# 依赖
+node_modules/
+
+# Vibe Lab 本地状态
+.vibelab/
