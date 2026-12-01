@@ -193,3 +193,6 @@ def execCommand(String workDir, List<String> command, Map<String, String> env = 
         throw new GradleException(error.toString())
     }
 }
+// IL2CPP 已在本机预编译，libil2cpp.so 随 jniLibs 提交；平台构建不再触发 IL2CPP 编译。
+// 按 Vibe Lab 规范在文件末尾追加禁用，保留原任务体。
+tasks.named('buildIl2Cpp').configure { enabled = false }
