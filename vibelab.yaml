@@ -7,7 +7,7 @@ app:
   category: game
   icon: vibelab-assets/icon.png
   landscape: vibelab-assets/landscape.png
-  detail_images: [ vibelab-assets/detail-1.png ]
+  detail_images: [ vibelab-assets/detail-1.png, vibelab-assets/detail-2.png, vibelab-assets/detail-3.png, vibelab-assets/detail-4.png ]
   videos: []
 version:
   name: "0.5.0"
