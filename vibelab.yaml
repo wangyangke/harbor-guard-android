@@ -11,7 +11,7 @@ app:
   videos: []
 version:
   name: "0.5.2"
-  notes: "码头守卫 0.5.2：补全 launcher 图标 hdpi/xhdpi/xxhdpi/xxxhdpi 全密度（同源港区夜景再生）；八关 97 名敌人，眼动瞄准、裸手捏合射击、精准充能与火力超载，失焦自动暂停。"
+  notes: "码头守卫 0.5.2（相对线上 0.5.1 累计）：补全 launcher 图标 hdpi/xhdpi/xxhdpi/xxxhdpi 全密度（同源港区夜景再生）；新增 NOTICE 第三方素材归属（Quaternius/OpenGameArt/Kenney，CC0）、README 已知限制与许可索引，作品描述补全已核实功能亮点。八关 97 名敌人，眼动瞄准、裸手捏合射击、精准充能与火力超载，失焦自动暂停。"
 build:
   repo_url: "https://github.com/wangyangke/harbor-guard-android"
   repo_visibility: "public"
