@@ -28,3 +28,6 @@ node_modules/
 
 # Vibe Lab 本地状态
 .vibelab/
+
+# macOS 杂项
+.DS_Store

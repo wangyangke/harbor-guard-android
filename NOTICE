@@ -1,0 +1,30 @@
+Harbor Guard (码头守卫) — Third-party attribution
+===================================================
+
+This project's own code and text are licensed under Apache License 2.0;
+see LICENSE.txt. The following third-party assets are used at runtime
+and remain under their respective licenses:
+
+Creature models (CC0 1.0, converted to FBX and URP materials):
+- Bat (夜翼蝙蝠): Quaternius, LowPoly Animated Monsters
+  https://quaternius.itch.io/lowpoly-animated-monsters
+- Zombie (污染僵尸): Quaternius, Zombie, Poly Pizza public listing
+  https://poly.pizza/m/VlXjG0N8Eg
+- Gargoyle (港区石像鬼): originally by Zuendholz on BlendSwap,
+  shared by yd on OpenGameArt
+  https://opengameart.org/content/gargoyle
+
+Environment and weapon kits (CC0 1.0, Kenney, www.kenney.nl):
+- City Kit Industrial 2.0: buildings, shipping containers, tanks and water towers
+  https://kenney.nl/assets/city-kit-industrial
+- Watercraft Kit 2.1: cargo ship, tug boat, buoy and cargo pile
+  https://kenney.nl/assets/watercraft-kit
+- Blaster Kit 2.1: held weapon model and equipment crates
+  https://kenney.nl/assets/blaster-kit
+
+CC0 1.0 reference: https://creativecommons.org/publicdomain/zero/1.0/
+
+PICO XR SDK, bundled ARR/JAR runtimes and the Gradle Wrapper remain
+subject to their respective vendor terms. No downloaded third-party
+scripts were executed; original source archives are retained outside
+this export project.

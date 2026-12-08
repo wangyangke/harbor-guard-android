@@ -41,6 +41,7 @@
 - `launcher/`：应用壳工程，入口 Activity 与应用名称、图标资源。
 - `unityLibrary/`：Unity 导出的 Android 库，含预编译原生库（`src/main/jniLibs/arm64-v8a/`）与 Unity 数据资产（`src/main/assets/`）。
 - `shared/`：Gradle 公共片段（符号保留、测试任务裁剪）。
+- `gradle/`：Gradle Wrapper 脚本与 jar。
 - `vibelab-assets/`：上架图标、横图与详情截图。
 - `.vibelab-prebuilt.json`：IL2CPP 预编译清单（so 与 global-metadata 的 sha256、Unity/NDK/ABI 等基线信息）。
 - `vibelab.yaml`：发布元数据（应用信息、素材引用、版本与构建配置）。
@@ -61,8 +62,16 @@ gradle :launcher:assembleRelease
 
 本仓库不含 Unity C# 源码。若要修改玩法、场景或敌人配置，需要在独立的 Unity 源工程（Unity 6000.3.25f1）中完成改动，重新导出 Android 工程、重新生成 `.vibelab-prebuilt.json` 清单，再回到本仓库执行 `:launcher:assembleRelease` 终验。直接在本仓库改 Unity 导出产物不生效。
 
+## 已知限制
+
+- 本仓库为 IL2CPP 预编译导出工程，不含 Unity C# 源码；玩法、场景或敌人配置的改动需回 Unity 源工程重导出后再回到本仓库构建（见上节）。
+- 上架详情截图取自开发期运行画面；当前封面横图与 detail-1 为同一画面，且暂无新的原生 16:9 实机截图可替换。
+- 本轮未在头显或模拟器上完成复测；眼动锁定、捏合命中精度与长时间佩戴舒适度以真机实际表现为准。
+- Unity 源工程内的版本号待下次重导出时与本导出工程对齐。
+
 ## 许可
 
 - 本项目自有代码与文案采用 **Apache License 2.0**，版权人 2026 wangyangke，见 `LICENSE.txt`。
 - 角色模型为第三方 CC0 1.0 素材（蝙蝠、僵尸来自 Quaternius，石像鬼来自 Zuendholz / OpenGameArt），原始来源与许可记录保存在 Unity 源工程内。
+- 第三方素材（角色模型、场景与武器套件）的完整归属、作者与来源链接详见 `NOTICE`。
 - PICO SDK 及随附 ARR/JAR 运行时遵循其各自许可条款。
